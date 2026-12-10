@@ -13,6 +13,7 @@ Vagrant.configure("2") do |config|
 
   config.vm.define "oerindex-vm" do |srv|
     srv.vm.box = "cloud-image/debian-13"
+    srv.vm.box_url = "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-13.json"
     srv.vm.synced_folder ".", "/vagrant"
     srv.ssh.insert_key = false
     srv.vm.hostname = "oerindex.box"
